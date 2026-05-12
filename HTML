@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroForte | Sustentabilidade e Futuro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+    <header role="banner" class="main-header">
+        <nav class="container nav-wrapper" aria-label="Menu principal">
+            <div class="logo">Agro<span>Forte</span></div>
+            
+            <div class="controls" role="group" aria-label="Controles de acessibilidade">
+                <button id="btn-contrast" title="Alternar Alto Contraste" aria-pressed="false">◐ Contraste</button>
+                <button onclick="adjustFont(1)" title="Aumentar texto">A+</button>
+                <button onclick="adjustFont(-1)" title="Diminuir texto">A-</button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <h1 id="hero-title" class="reveal">O Futuro do Agro é Sustentável</h1>
+                <p class="reveal">Equilibrando a alta produtividade com a preservação do ecossistema.</p>
+            </div>
+        </section>
+
+        <section id="features" class="container section-padding">
+            <h2 class="text-center reveal">Inovações no Campo</h2>
+            <div id="grid-cards" class="grid-layout">
+                </div>
+        </section>
+
+        <section class="bg-alt section-padding">
+            <div class="container">
+                <h2 class="text-center reveal">Nossos Compromissos</h2>
+                <div class="tab-container">
+                    <div class="tab-buttons" role="tablist">
+                        <button role="tab" aria-selected="true" aria-controls="panel-1" id="tab-1">Social</button>
+                        <button role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2">Ambiental</button>
+                        <button role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3">Econômico</button>
+                    </div>
+                    <div id="panel-1" role="tabpanel" aria-labelledby="tab-1" class="tab-content active">
+                        <p>Fomento à agricultura familiar e segurança no trabalho rural.</p>
+                    </div>
+                    <div id="panel-2" role="tabpanel" aria-labelledby="tab-2" class="tab-content" hidden>
+                        <p>Reflorestamento de APPs e monitoramento de bacias hidrográficas.</p>
+                    </div>
+                    <div id="panel-3" role="tabpanel" aria-labelledby="tab-3" class="tab-content" hidden>
+                        <p>Eficiência produtiva garantindo a rentabilidade do produtor.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 AgroForte - Tecnologia a serviço da vida.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
