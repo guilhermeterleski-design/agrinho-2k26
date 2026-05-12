@@ -1,0 +1,108 @@
+/* --- DESIGN SYSTEM & VARIABLES --- */
+:root {
+    --primary: #1b5e20;
+    --secondary: #4caf50;
+    --accent: #ffc107;
+    --bg-body: #ffffff;
+    --bg-alt: #f1f8e9;
+    --text-main: #212121;
+    --white: #ffffff;
+    --radius: 8px;
+    --gap: 20px;
+    --font-size: 16px;
+}
+
+/* --- ALTO CONTRASTE --- */
+body.high-contrast {
+    --primary: #ffff00;
+    --secondary: #ffff00;
+    --bg-body: #000000;
+    --bg-alt: #000000;
+    --text-main: #ffffff;
+    --white: #000000;
+}
+
+/* --- RESET & BASE --- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: var(--font-size);
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    line-height: 1.6;
+    transition: background 0.3s, color 0.3s;
+}
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+.section-padding { padding: 60px 0; }
+.text-center { text-align: center; }
+.bg-alt { background-color: var(--bg-alt); }
+
+/* --- HEADER & NAV --- */
+.main-header {
+    background: var(--primary);
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-wrapper { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-weight: bold; font-size: 1.5rem; }
+.controls button {
+    background: var(--secondary);
+    border: none;
+    color: white;
+    padding: 5px 12px;
+    margin-left: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* --- GRID SYSTEM (Flexibilidade solicitada) --- */
+.grid-layout {
+    display: grid;
+    /* Altere aqui o número de colunas */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--gap);
+    margin-top: 40px;
+}
+
+.card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: var(--radius);
+    border: 1px solid #ddd;
+    transition: transform 0.3s ease;
+}
+.card:hover { transform: translateY(-5px); }
+
+/* --- TABS SYSTEM --- */
+.tab-buttons { border-bottom: 2px solid var(--secondary); margin-bottom: 20px; }
+.tab-buttons button {
+    padding: 10px 20px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--text-main);
+}
+.tab-buttons button[aria-selected="true"] {
+    background: var(--secondary);
+    color: white;
+}
+.tab-content { padding: 20px; background: var(--white); border-radius: var(--radius); }
+
+/* --- ANIMAÇÕES --- */
+.reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+/* ACESSIBILIDADE: SKIP LINK */
+.skip-link {
+    position: absolute; top: -40px; left: 0;
+    background: var(--accent); color: #000; padding: 8px;
+    z-index: 200; transition: top 0.3s;
+}
+.skip-link:focus { top: 0; }
